@@ -1,0 +1,4 @@
+.git
+.venv
+modele_origine
+**/__pycache__

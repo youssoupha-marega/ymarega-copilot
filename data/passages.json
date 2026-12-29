@@ -1,0 +1,762 @@
+[
+ {
+  "page": "résumé",
+  "page_pdf": 11,
+  "texte": "L’échantillonnage fondé sur les répondants (EFR) est une méthode d’échantillonnage en chaîne permettant d’accéder à une population dont les limites, la taille, et la structure sont peu connues, ou dite cachée, en se basant sur les liens sociaux entre les individus pour recruter des participants (Heckathorn, 1997)."
+ },
+ {
+  "page": "résumé",
+  "page_pdf": 11,
+  "texte": "Bien que la méthode d’EFR s’avère efficace pour le recrutement des membres de populations cachées, le réseau social obtenu est une représentation partielle du réseau social de la population : seuls les liens entre les recruteurs et les recrues sont observés dans l’échantillon."
+ },
+ {
+  "page": "résumé",
+  "page_pdf": 11,
+  "texte": "Cette photographie partielle du réseau social de la population rend difficile l’estimation de certains paramètres d’interactions communautaires tels que l’homophilie, définie comme la tendance pour les individus ayant des attributs similaires à partager davantage de liens sociaux. Ce rapport s’intéresse à l’estimation du niveau d’homophilie dans une population à structure de blocs, composée d’un nombre fini de groupes d’individus partageant des liens sociaux, à partir d’échantillons obtenus par la méthode d’EFR."
+ },
+ {
+  "page": "résumé",
+  "page_pdf": 11,
+  "texte": "Ce rapport s’intéresse à l’estimation du niveau d’homophilie dans une population à structure de blocs, composée d’un nombre fini de groupes d’individus partageant des liens sociaux, à partir d’échantillons obtenus par la méthode d’EFR. Les résultats de l’étude de simulations, qui généralisent ceux de Yauck et al.(2021) pour une population constituée d’un seul groupe, montrent que les estimations du niveau l’homophilie sont biaisées pour toutes les combinaisons des paramètres de la population et de la méthode d’échantillonnage. Mots-clés:"
+ },
+ {
+  "page": "résumé",
+  "page_pdf": 11,
+  "texte": "Mots-clés: Échantillonnage fondé sur les répondants ; Réseau social ; Modèles de blocs stochastiques ; Homophilie."
+ },
+ {
+  "page": "1",
+  "page_pdf": 13,
+  "texte": "Une population est considérée comme cachée quand la reconnaissance et l’accès à ses membres sont potentiellement difficiles (Heckathorn, 1997). Les membres des populations cachées, par exemple les travailleurs du sexe, les immigrants sans papiers légaux, ou les utilisateurs de drogues injectables dissimulent généralement leur appartenance à la population afin d’éviter la stigmatisation, la discrimination ou les poursuites judiciaires."
+ },
+ {
+  "page": "1",
+  "page_pdf": 13,
+  "texte": "Les membres de ces populations sont généralement soucieux de leur vie privée et peu disposés à participer à des études, rendant les méthodes d’échantillonnage classiques peu efficaces dans une perspective de recrutement. Les membres des populations dites cachées partagent souvent des liens sociaux du fait de la fréquence et de l’importance de leurs interactions."
+ },
+ {
+  "page": "1",
+  "page_pdf": 13,
+  "texte": "Les membres des populations dites cachées partagent souvent des liens sociaux du fait de la fréquence et de l’importance de leurs interactions. Les méthodes d’échantillonnage en chaîne, telles que l’échantillonnage en boule de neige, s’appuient sur le réseau social sous-jacent de la population pour accéder aux membres (Goodman, 1961)."
+ },
+ {
+  "page": "1",
+  "page_pdf": 13,
+  "texte": "Les méthodes d’échantillonnage en chaîne, telles que l’échantillonnage en boule de neige, s’appuient sur le réseau social sous-jacent de la population pour accéder aux membres (Goodman, 1961). Cependant, les échantillons obtenus avec de telles méthodes sont souvent tributaires de l’échantillon initial sélectionné (Erickson, 1979), impliquant souvent un sur-échantillonnage ou sous-échantillonnage d’une frange de la population ayant certaines caractéristiques."
+ },
+ {
+  "page": "1",
+  "page_pdf": 13,
+  "texte": "Cependant, les échantillons obtenus avec de telles méthodes sont souvent tributaires de l’échantillon initial sélectionné (Erickson, 1979), impliquant souvent un sur-échantillonnage ou sous-échantillonnage d’une frange de la population ayant certaines caractéristiques. Ces limites rendent les échantillons en boule de neige non représentatifs de la population : les estimations obtenues à partir de ces échantillons ne peuvent donc pas être généralisés à la population (Yauck et al., 2021)."
+ },
+ {
+  "page": "1",
+  "page_pdf": 13,
+  "texte": "Ces limites rendent les échantillons en boule de neige non représentatifs de la population : les estimations obtenues à partir de ces échantillons ne peuvent donc pas être généralisés à la population (Yauck et al., 2021). L’échantillonnage fondé sur les répondants (EFR) est une variante de l’échantillonnage en boule de neige, qui s’appuie sur le réseau social de la population pour recruter des participants (Heckathorn, 1997). La méthode d’échantillonnage EFR est décrite comme suit."
+ },
+ {
+  "page": "1",
+  "page_pdf": 13,
+  "texte": "La méthode d’échantillonnage EFR est décrite comme suit. Des membres de la population sont initialement choisis, souvent de manière à garantir une représentativité du point de vue de certaines caractéristiques, et récompensés pour participer à l’étude. Ces membres qui composent l’échantillon initial, dénommés"
+ },
+ {
+  "page": "2",
+  "page_pdf": 14,
+  "texte": "graines, sont ensuite incités à recruter leurs pairs ; ils reçoivent un nombre fini de coupons avec la promesse d’une compensation supplémentaire pour chaque nouveau recrutement. Ainsi, par vagues de recrutement successifs, le processus d’EFR se poursuit jusqu’à ce qu’une taille d’échantillon cible soit atteinte. Contrairement aux échantillons boule de neige, les échantillons fondés sur les répondants ne sont pas tributaires des membres initiaux sélectionnés du fait de la limitation de leur influence à travers le nombre de coupons reçus."
+ },
+ {
+  "page": "2",
+  "page_pdf": 14,
+  "texte": "Contrairement aux échantillons boule de neige, les échantillons fondés sur les répondants ne sont pas tributaires des membres initiaux sélectionnés du fait de la limitation de leur influence à travers le nombre de coupons reçus. De plus, les participants sont moins soucieux de la protection de leur vie privée étant donné qu’ils sont recrutés par leurs pairs. De ce fait, l’échantillon EFR est généralement plus homogène et représentatif de la population."
+ },
+ {
+  "page": "2",
+  "page_pdf": 14,
+  "texte": "De ce fait, l’échantillon EFR est généralement plus homogène et représentatif de la population. À travers la distribution des coupons, les liens entre les recruteurs et les recrues sont observés au sein de l’échantillon ; tous les autres liens, potentiellement présents dans le réseau social de la population, ne sont pas observés. Le réseau social de l’échantillon EFR est donc une photographie partielle du réseau social de la population."
+ },
+ {
+  "page": "2",
+  "page_pdf": 14,
+  "texte": "Le réseau social de l’échantillon EFR est donc une photographie partielle du réseau social de la population. Cette observation partielle du réseau social rend difficile l’estimation de certains paramètres d’interactions communautaires tels que l’homophilie, définie comme la tendance pour les individus ayant des attributs similaires à établir davantage de liens entre eux (Bidart, 2008)."
+ },
+ {
+  "page": "2",
+  "page_pdf": 14,
+  "texte": "Ce résultat a été mis en exergue par Yauck et al.(2021), qui ont montré que les estimations du niveau d’homophilie à partir d’échantillons tirés par la méthode EFR sont biaisées. Les travaux de Yauck et al.(2021) se sont intéressés à des populations générées suivant des modèles exponentiels de graphes aléatoires, où les individus partagent des liens suivant un seul réseau social, donc formant un seul groupe."
+ },
+ {
+  "page": "2",
+  "page_pdf": 14,
+  "texte": "Les travaux de Yauck et al.(2021) se sont intéressés à des populations générées suivant des modèles exponentiels de graphes aléatoires, où les individus partagent des liens suivant un seul réseau social, donc formant un seul groupe. Lorsque la population sous-jacente est formée de plusieurs groupes dans lesquels seuls les individus appartenant au même groupe peuvent potentiellement partager des liens sociaux, les modèles de blocs stochastiques sont les mieux adaptés."
+ },
+ {
+  "page": "2",
+  "page_pdf": 14,
+  "texte": "Lorsque la population sous-jacente est formée de plusieurs groupes dans lesquels seuls les individus appartenant au même groupe peuvent potentiellement partager des liens sociaux, les modèles de blocs stochastiques sont les mieux adaptés. Ces modèles de graphes aléatoires, qui permettent de générer des populations à structure de blocs (PSB), sont caractérisés par les probabilités d’appartenance aux groupes ainsi que par la densité des liens intra-groupe et inter-groupe (Lee and Wilkinson, 2019)."
+ },
+ {
+  "page": "2",
+  "page_pdf": 14,
+  "texte": "Ces modèles de graphes aléatoires, qui permettent de générer des populations à structure de blocs (PSB), sont caractérisés par les probabilités d’appartenance aux groupes ainsi que par la densité des liens intra-groupe et inter-groupe (Lee and Wilkinson, 2019). Ce document porte sur l’étude du biais des estimations du niveau d’homophilie sur des PSB obtenues à partir d’échantillons générés suivant la méthode d’EFR."
+ },
+ {
+  "page": "3",
+  "page_pdf": 15,
+  "texte": "Le document est divisé en trois chapitres. Dans le chapitre 1, nous présentons la terminologie associée à un réseau social, le processus de génération d’une PSB ainsi que les paramètres communautaires qui lui sont associés, puis trois méthodes d’échantillonnage. Dans le chapitre 2, nous présentons la méthodologie de génération d’une PSB, puis des échantillons suivant les processus d’échantillonnage en chaîne."
+ },
+ {
+  "page": "3",
+  "page_pdf": 15,
+  "texte": "Dans le chapitre 2, nous présentons la méthodologie de génération d’une PSB, puis des échantillons suivant les processus d’échantillonnage en chaîne. Dans le chapitre 3, nous présentons une étude de simulations afin d’évaluer les estimations des niveaux d’homophilie de la population à partir des échantillons. Des tableaux complémentaires en lien avec l’étude de simulations et le code R des fonctions utilisées sont présentés en annexe."
+ },
+ {
+  "page": "5",
+  "page_pdf": 17,
+  "texte": "INTRODUCTION À L’ÉCHANTILLONNAGE SUR LES RÉSEAUX SOCIAUX 1.1 Réseau social Un réseau social désigne un ensemble d’individus ou de groupes sociaux reliés les uns aux autres par des liens sociaux créés à travers des interactions. Un groupe social est un ensemble d’individus partageant des caractéristiques, par exemple l’ensemble des travailleurs d’une entreprise peuvent former un groupe social. Les individus d’un groupe social ne sont pas nécessairement reliés. L’analyse des réseaux sociaux étudie les liens entre les individus d’un réseau social."
+ },
+ {
+  "page": "5",
+  "page_pdf": 17,
+  "texte": "L’analyse des réseaux sociaux étudie les liens entre les individus d’un réseau social. 1.1.1 Graphe et matrice d’adjacence Un réseau social peut être représenté par un graphe G = (N , E), où N est l’ensemble des sommets (individus) de taille N := |N | et E est l’ensemble des arêtes (liens) de taille M := |E|. Un lien entre deux individus du réseau social est matérialisé par une arête entre les deux sommets correspondants aux deux individus."
+ },
+ {
+  "page": "5",
+  "page_pdf": 17,
+  "texte": "Un lien entre deux individus du réseau social est matérialisé par une arête entre les deux sommets correspondants aux deux individus. L’ensemble des sommets est N = {1, 2, . . . , N}, donc l’ensemble des arêtes E peut s’écrire comme et les sommets p et q forment une arête}. Une arête (p, q) est orientée si elle part du sommet p vers le sommet q ; les sommets p et q correspondent respectivement à l’origine et à l’extrémité de l’arête (p, q). On distingue principalement deux types de graphes : les graphes orientés (dirigés) et les graphes non"
+ },
+ {
+  "page": "6",
+  "page_pdf": 18,
+  "texte": "orientés (non dirigés). Dans les graphes orientés, les arêtes ont une orientation. La figure 1.1 représente le graphe orienté d’un réseau social composé de N = 5 individus et de M = 7 liens, avec On a par exemple que l’arête (4, 5) part de l’origine 4 vers l’extrémité 5 ; notons que les arêtes (1, 4) et (4, 1) sont différentes par leur orientation. Dans les graphes non orientés, Figure 1.1 – Graphe orienté avec un cycle les arêtes n’ont pas d’orientation : l’arête (p, q) est identique à l’arête (q, p)."
+ },
+ {
+  "page": "6",
+  "page_pdf": 18,
+  "texte": "Dans les graphes non orientés, Figure 1.1 – Graphe orienté avec un cycle les arêtes n’ont pas d’orientation : l’arête (p, q) est identique à l’arête (q, p). La figure 1.2 représente le graphe non orienté d’un réseau social composé de M = 6 individus et de N = 7 liens, avec On a par exemple que l’individu 4 est relié aux individus 2, 3 et 6. Par ailleurs, on dit qu’une arête est cyclique si les sommets formant l’arête sont identiques et un graphe contient un cycle si le graphe contient une arête cyclique."
+ },
+ {
+  "page": "6",
+  "page_pdf": 18,
+  "texte": "Par ailleurs, on dit qu’une arête est cyclique si les sommets formant l’arête sont identiques et un graphe contient un cycle si le graphe contient une arête cyclique. Par exemple le graphe de la figure 1.1 contient un cycle : l’arête (3, 3) est cyclique."
+ },
+ {
+  "page": "7",
+  "page_pdf": 19,
+  "texte": "Figure 1.2 – Graphe non orienté sans cycle Un graphe peut être représenté par une matrice d’adjacence N × N, notée Y , et d’éléments 0, 1. Le (p, q)-ième élément de la matrice Y, noté Ypq, est égal à 1 si les sommets p et q sont reliés et égal à 0 sinon. La matrice d’adjacence d’un graphe non orienté est symétrique, donc pour toute paire de sommets (p, q) on a Ypq = Yqp. De plus, les éléments diagonaux de la matrice d’adjacence d’un graphe sans cycle sont tous nuls, i.e. Ypp = 0 pour tout sommet p."
+ },
+ {
+  "page": "7",
+  "page_pdf": 19,
+  "texte": "Ypp = 0 pour tout sommet p. Dans le graphe de la figure 1.2, comme le sommet 4 est relié aux sommets 2, 3 et 6, on a Y42 = Y43 = Y46 = 1, mais comme il n’est pas relié aux sommets 1 et 5, on a Y41 = Y45 = 0. Puisque le graphe est non orienté et sans cycle, sa matrice d’adjacence est donnée par"
+ },
+ {
+  "page": "8",
+  "page_pdf": 20,
+  "texte": "La matrice d’adjacence de la figure 1.1 est donnée par qui n’est pas symétrique : la matrice d’adjacence d’un graphe non orienté n’est pas nécessairement symétrique. Par ailleurs, l’arête (3, 3) est cyclique, donc on a Y33 = 1. 1.1.2 Structure d’un réseau social Une caractéristique commune à plusieurs réseaux sociaux est la structure communautaire (Newman and Girvan, 2004) : le regroupement des individus du réseau social en plusieurs groupes."
+ },
+ {
+  "page": "8",
+  "page_pdf": 20,
+  "texte": "1.1.2 Structure d’un réseau social Une caractéristique commune à plusieurs réseaux sociaux est la structure communautaire (Newman and Girvan, 2004) : le regroupement des individus du réseau social en plusieurs groupes. Au sein d’un groupe, les liens sont plus denses, alors qu’entre les groupes, les liens sont moins denses ; c’est-à-dire les individus d’un réseau social ont tendance à avoir plus d’interactions avec les individus au sein de leur groupe. Cette tendance est appelée homophilie."
+ },
+ {
+  "page": "8",
+  "page_pdf": 20,
+  "texte": "Cette tendance est appelée homophilie. De manière plus formelle, l’homophilie est définie comme : « la tendance à préférer entretenir des relations avec des personnes qui nous ressemblent » (Bidart, 2008). Nous allons illustrer le concept de structure communautaire à l’aide de l’exemple de la figure 1.3, qui est un réseau social composé de 90 individus (sommets) et de 2386 liens (arêtes), où les individus forment 3 groupes (Lee and Wilkinson, 2019)."
+ },
+ {
+  "page": "8",
+  "page_pdf": 20,
+  "texte": "Nous allons illustrer le concept de structure communautaire à l’aide de l’exemple de la figure 1.3, qui est un réseau social composé de 90 individus (sommets) et de 2386 liens (arêtes), où les individus forment 3 groupes (Lee and Wilkinson, 2019). Les sommets numérotés de 1 à 25 sont regroupés dans le groupe 1, de 26 à 55 dans le groupe 2 et de 56 à 90 dans le groupe 3. Notons que les individus d’un même groupe présentent davantage de liens entre eux qu’avec les individus d’un autre groupe (homophilie)."
+ },
+ {
+  "page": "8",
+  "page_pdf": 20,
+  "texte": "Notons que les individus d’un même groupe présentent davantage de liens entre eux qu’avec les individus d’un autre groupe (homophilie). Par ailleurs, on remarque que les individus d’un même groupe partagent environ le même nombre de liens. De plus, deux individus d’un même groupe partagent environ le même nombre de liens avec les individus des autres groupes. On dit alors que les liens entre les individus du réseau social sont générés de façon uniforme."
+ },
+ {
+  "page": "8",
+  "page_pdf": 20,
+  "texte": "On dit alors que les liens entre les individus du réseau social sont générés de façon uniforme. Par exemple, le sommet 1 a 15 liens avec le groupe 1, 3 liens avec le groupe 2 et 2 liens avec le groupe 3 ; le sommet 2 a 16"
+ },
+ {
+  "page": "9",
+  "page_pdf": 21,
+  "texte": "Figure 1.3 – Un réseau social composé de 90 individus liens avec le groupe 1, 4 liens avec le groupe 2 et 1 liens avec le groupe 3. On remarque que les sommets 1 et 2 appartiennent au même groupe et ont environ le même nombre de liens avec les individus des groupes 1, 2 et 3. Enfin, les liens sociaux sont générés de façon indépendante. En effet, ce graphe a été obtenu, en prenant chaque paire de sommets (p, q) et en simulant une arête en fonction des groupes de p et de q :"
+ },
+ {
+  "page": "9",
+  "page_pdf": 21,
+  "texte": "En effet, ce graphe a été obtenu, en prenant chaque paire de sommets (p, q) et en simulant une arête en fonction des groupes de p et de q : — si p et q appartiennent au même groupe, alors la probabilité qu’il existe une arête — si p et q appartiennent respectivement aux groupes 1 et 2, alors la probabilité qu’il existe une arête (p, q) est C12 = 0.15 ; — si p et q appartiennent respectivement aux groupes 1 et 3, alors la probabilité qu’il existe une arête (p, q) est C13 = 0.05 ;"
+ },
+ {
+  "page": "9",
+  "page_pdf": 21,
+  "texte": "— si p et q appartiennent respectivement aux groupes 1 et 3, alors la probabilité qu’il existe une arête (p, q) est C13 = 0.05 ; — si p et q appartiennent respectivement aux groupes 2 et 3, alors la probabilité qu’il existe une arête (p, q) est C23 = 0.05. Les probabilités C11, C12, C13 et C23 peuvent être regroupées dans une matrice qui sera détaillée à la section 1.2.1. La matrice d’adjacence correspondant à ce graphe est présentée à la figure 1.4, où un"
+ },
+ {
+  "page": "10",
+  "page_pdf": 22,
+  "texte": "Figure 1.4 – Matrice d’adjacence de l’exemple de la figure 1.3 point noir représente un \"1\" et un espace représente un \"0\". Cette matrice d’adjacence est partitionnée en sous-matrices carrées : c’est une matrice de blocs. C’est qu’en effet, le réseau social de la figure 1.3 a été généré par un processus de génération d’une population à structure de blocs (PSB)."
+ },
+ {
+  "page": "10",
+  "page_pdf": 22,
+  "texte": "C’est qu’en effet, le réseau social de la figure 1.3 a été généré par un processus de génération d’une population à structure de blocs (PSB). 1.2 Processus de génération d’une population à structure de blocs Le processus de génération d’une PSB (Lee and Wilkinson, 2019) permet de générer un graphe aléatoire dont les sommets sont classés dans des groupes qui sont caractérisés par la densité des liens. Par exemple les liens intra-groupes peuvent être plus denses que les liens inter-groupes."
+ },
+ {
+  "page": "10",
+  "page_pdf": 22,
+  "texte": "Par exemple les liens intra-groupes peuvent être plus denses que les liens inter-groupes. Les arêtes du graphe sont générées de façon uniforme, en fonction des groupes des sommets qui forment les arêtes. De plus, elles sont générées de façon indépendante. Le processus prend en entrée deux paramètres : la matrice de groupes et la matrice de blocs qui vont être présentées dans les paragraphes suivants."
+ },
+ {
+  "page": "11",
+  "page_pdf": 23,
+  "texte": "1.2.1 Définition des paramètres du processus Dans le processus de génération d’une PSB, les sommets du graphe sont classés dans K groupes différents numérotés de 1 à K, avec K < N. Le vecteur de groupe Zp, avec p ∈ {1, . . . , N}, est un vecteur de taille K qui indique le groupe auquel le sommet p appartient. Tous les éléments du vecteur Zp sont égaux à 0 sauf un élément qui est égal à 1. La position de l’élément du vecteur Zp qui est égal à 1 indique le numéro du groupe du sommet p. Par exemple, si alors le sommet p appartient au groupe i."
+ },
+ {
+  "page": "11",
+  "page_pdf": 23,
+  "texte": "Par exemple, si alors le sommet p appartient au groupe i. On définit aussi la matrice de groupes Z de , dont la p-ième ligne est le vecteur de groupe Zp. La taille du groupe j, notée Bj , se calcule en utilisant la matrice Z, Bj est la somme contenant la taille de chacun des K groupes. Pour un graphe G non orienté, la matrice de blocs, notée C, est une matrice de taille K×K dont l’élément Cij représente la probabilité qu’il existe une arête entre les sommets p et q sachant que p appartient au groupe i et q appartient au groupe j."
+ },
+ {
+  "page": "11",
+  "page_pdf": 23,
+  "texte": "Pour un graphe G non orienté, la matrice de blocs, notée C, est une matrice de taille K×K dont l’élément Cij représente la probabilité qu’il existe une arête entre les sommets p et q sachant que p appartient au groupe i et q appartient au groupe j. Notons que l’existence d’une arête est indépendante de l’existence de toute autre arête ; l’existence d’une arête dépend uniquement des groupes des sommets formant l’arête."
+ },
+ {
+  "page": "11",
+  "page_pdf": 23,
+  "texte": "Notons que l’existence d’une arête est indépendante de l’existence de toute autre arête ; l’existence d’une arête dépend uniquement des groupes des sommets formant l’arête. En termes mathématiques, P(Ypq = 1|Zpi = 1 et Zqj = 1) = Cij , donc conditionnellement à Zp et Zq, la variable aléatoire Ypq suit une loi de Bernoulli de probabilité Cij qui est égale p CZq. De plus, les variables aléatoires Ypq et Yrs sont indépendantes pour tout (p, q) ̸= (r, s)."
+ },
+ {
+  "page": "11",
+  "page_pdf": 23,
+  "texte": "De plus, les variables aléatoires Ypq et Yrs sont indépendantes pour tout (p, q) ̸= (r, s). Notons que la somme des lignes ou des colonnes de la matrice de blocs C n’est pas nécessairement égale à 1. La matrice du nombre d’arêtes entre les groupes, notée E, est une matrice de taille K × K dont l’élément Eij représente le nombre d’arêtes formés par des sommets des groupes i et j, pour un graphe G non orienté. La matrice E se calcule en utilisant les"
+ },
+ {
+  "page": "12",
+  "page_pdf": 24,
+  "texte": "T Y Z où les éléments diagonaux sont divisés par 2. Les éléments Eij sont donnés par Eij = Par ailleurs, la matrice du nombre d’arêtes possibles entre les groupes, notée A, est une matrice de taille K × K, dont l’élément Aij représente le nombre maximal d’arêtes qu’on peut former avec les sommets des groupes i et j. Pour un graphe non orienté, on a Aij = BiBj si i ̸= j ; Aii = Bi(Bi − 1)/2 sinon. Comme pour les Eij , les éléments Aij sont donnés par Aij = p<q 1(Zpi = 1, Zqj = 1)."
+ },
+ {
+  "page": "12",
+  "page_pdf": 24,
+  "texte": "Comme pour les Eij , les éléments Aij sont donnés par Aij = p<q 1(Zpi = 1, Zqj = 1). Étant donnée la distribution de la variable aléatoire Ypq, le nombre d’arêtes formées par des sommets des groupes i et j, Eij , est une variable aléatoire qui suit une loi binomiale de paramètres Aij et Cij , où Aij représente le nombre d’essais et Cij représente la probabilité de succès. Comme pour la matrice Y , si le graphe G est non orienté alors les matrices E, C et A sont symétriques."
+ },
+ {
+  "page": "12",
+  "page_pdf": 24,
+  "texte": "Comme pour la matrice Y , si le graphe G est non orienté alors les matrices E, C et A sont symétriques. Dans l’exemple de la figure 1.3, les vecteurs de groupes Zp sont donnés par : donc la matrice de groupe est De plus, la matrice de blocs est donnée par"
+ },
+ {
+  "page": "13",
+  "page_pdf": 25,
+  "texte": "1.2.2 Equivalence stochastique Dans le processus de génération d’une PSB, les individus d’un même groupe sont dits stochastiquement équivalents, car ils ont la même probabilité d’avoir un lien avec un individu du même groupe ou d’un autre groupe (Nowicki and Snijders, 2001). Le concept d’équivalence stochastique garantit l’uniformité et l’indépendance des liens : l’existence d’une arête dépend seulement des matrices Z et C."
+ },
+ {
+  "page": "13",
+  "page_pdf": 25,
+  "texte": "Le concept d’équivalence stochastique garantit l’uniformité et l’indépendance des liens : l’existence d’une arête dépend seulement des matrices Z et C. Par contre, l’équivalence stochastique n’implique pas l’homophilie : les éléments diagonaux de la matrice C n’ont pas nécessairement des valeurs supérieures aux éléments hors diagonaux. Néanmoins, les réseaux sociaux ont généralement une structure communautaire caractérisée par l’homophilie dans la pratique."
+ },
+ {
+  "page": "13",
+  "page_pdf": 25,
+  "texte": "Néanmoins, les réseaux sociaux ont généralement une structure communautaire caractérisée par l’homophilie dans la pratique. 1.2.3 Vraisemblance et estimation des paramètres On considère un échantillon de taille n tiré d’une PSB dont le processus de génération a été décrit à la section 1.2. Nos observations sont données par la matrice d’adjacence y et la matrice de groupes z. Le graphe décrivant les liens entre les individus de l’échantillon est noté g."
+ },
+ {
+  "page": "13",
+  "page_pdf": 25,
+  "texte": "Le graphe décrivant les liens entre les individus de l’échantillon est noté g. Selon l’hypothèse que le graphe g est non orienté et sans cycle, la vraisemblance de la matrice de blocs C, notée L(C|y, z), est donnée par Conditionnellement à Zp et Zq, la variable aléatoire Ypq suit une loi de Bernoulli de p CZq, la vraisemblance devient donc La vraisemblance peut être écrite en fonction des matrices C, E et A."
+ },
+ {
+  "page": "13",
+  "page_pdf": 25,
+  "texte": "En considérant toutes les paires de sommets (p, q), tel que le sommet p appartient au groupe i et le sommet q appartient au groupe j, avec i et j ∈ {1, . . . , K}, l’équation (1.1) peut se"
+ },
+ {
+  "page": "14",
+  "page_pdf": 26,
+  "texte": "où πij (y|z, C) est la fonction de distribution du nombre d’arêtes entre les sommets des groupes i et j."
+ },
+ {
+  "page": "14",
+  "page_pdf": 26,
+  "texte": "où πij (y|z, C) est la fonction de distribution du nombre d’arêtes entre les sommets des groupes i et j. Elle est donnée par p<q 1(zpi=1,zqj=1)ypq p<q 1(zpi=1,zqj=1)ypq Aij−Eij La vraisemblance devient alors Aij−Eij La log-vraisemblance de l’équation (1.3) est donnée par Aij−Eij Eij log(Cij ) + (Aij − Eij ) log(1 − Cij ) on en deduit la dérivée de la log-vraisemblance L(C|y, z) par rapport à Cij Aij − Eij Eij − CijAij Cij (1 − Cij ) En annulant la dérivée de la log-vraisemblance L(C|y, z) par rapport à Cij , on obtient Eij − CijAij Cij (1 − Cij )"
+ },
+ {
+  "page": "15",
+  "page_pdf": 27,
+  "texte": "La dérivée seconde de la log-vraisemblance L(C|y, z) par rapport à Cij est donnée par Aij − Eij D’après (1.4) et (1.5), l’estimateur du maximum de vraisemblance de Cij est donnée par Étant donné que les groupes des individus sont inconnus, il faut poser des hypothèses sur le vecteur de groupe Zp. On suppose que les variables aléatoires Zp et Zq sont indépendantes et que P(Zpi = 1) = θi , où θi est le i-ième élément d’un vecteur , tel que PK i=1 θi = 1 ; θi représente la probabilité qu’un individu appartienne au groupe i."
+ },
+ {
+  "page": "15",
+  "page_pdf": 27,
+  "texte": "On suppose que les variables aléatoires Zp et Zq sont indépendantes et que P(Zpi = 1) = θi , où θi est le i-ième élément d’un vecteur , tel que PK i=1 θi = 1 ; θi représente la probabilité qu’un individu appartienne au groupe i. D’après ces hypothèses, la variable aléatoire Zp suit une loi multinomiale de probabilité θ, la vraisemblance de θ est donc donnée par La maximisation de L(θ|Z) sous la contrainte que PK i=1 θi = 1 nous donne l’estimateur du maximum de vraisemblance de θj , noté θbj , qui est donné par donc l’estimateur du vecteur θ est θb = (θb1, θb2, . . . , θbK) 1.3 Échantillonnage en chaîne Les échantillonnages en chaîne sont des méthodes d’échantillonnage non probabilistes qui s’appuient sur les relations sociales pour recruter les membres (individus) d’une population dite cachée, c’est-à-dire pour laquelle les limites et la structure sont peu connues."
+ },
+ {
+  "page": "16",
+  "page_pdf": 28,
+  "texte": "Les individus issus de cette population cachent généralement leur appartenance pour éviter d’être stigmatisés ou poursuivis par la justice (Heckathorn, 1997). Par exemple les utilisateurs de drogues injectables, les immigrants illégaux et les travailleurs du sexe constituent des populations cachées. Les populations cachées se caractérisent donc par une absence de cadre d’échantillonnage et des craintes par rapport à la protection de la vie privée."
+ },
+ {
+  "page": "16",
+  "page_pdf": 28,
+  "texte": "Les populations cachées se caractérisent donc par une absence de cadre d’échantillonnage et des craintes par rapport à la protection de la vie privée. Les méthodes d’échantillonnage classiques ne permettent pas d’obtenir, de façon efficace, des échantillons représentatifs de la population. Nous allons présenter, dans les prochaines sections, trois méthodes classiques d’échantillonnage en chaîne adaptées aux populations cachées."
+ },
+ {
+  "page": "16",
+  "page_pdf": 28,
+  "texte": "Nous allons présenter, dans les prochaines sections, trois méthodes classiques d’échantillonnage en chaîne adaptées aux populations cachées. 1.3.1 Échantillonnage en boule de neige L’échantillonnage en chaîne le plus connu est l’échantillonnage en boule de neige (EBN). L’EBN est basé sur un processus de référencement, des individus de la population cible par leurs pairs, pour participer à une étude. Proposé par Goodman (1961), le processus de référencement de l’échantillonnage en boule de neige peut être décrit comme suit :"
+ },
+ {
+  "page": "16",
+  "page_pdf": 28,
+  "texte": "Proposé par Goodman (1961), le processus de référencement de l’échantillonnage en boule de neige peut être décrit comme suit : 1. un échantillon désigné sous le nom d’échantillon initial est tiré à partir de la population cible ; 2. le chercheur approche les individus de l’échantillon initial, leur propose de participer à l’étude et à référer d’autres individus de la population pour participer à 3. chaque individu participant à l’étude est invité, à son tour, à référer d’autres individus de la population pour participer à l’étude ;"
+ },
+ {
+  "page": "16",
+  "page_pdf": 28,
+  "texte": "4. le référencement se poursuit jusqu’à ce que le chercheur obtienne la taille d’échantillon désirée. À l’instar d’une boule de neige roulante, plus les référencements augmentent, plus la taille de l’échantillon augmente. L’échantillonnage en boule de neige se confronte à différentes limites (Erickson, 1979). Premièrement, l’échantillon final est souvent tributaire de l’échantillon initial. Les in-"
+ },
+ {
+  "page": "17",
+  "page_pdf": 29,
+  "texte": "dividus sont recrutés par le traçage des liens, généralement par convenance, rendant peu plausible le caractère aléatoire du processus de recrutement. Deuxièmement, les individus les plus coopératifs, généralement avec moins de craintes par rapport à la protection de la vie privée, sont sur-échantillonnés. Le sur-échantillonnage s’accentue si les individus de l’échantillon initial sont des volontaires."
+ },
+ {
+  "page": "17",
+  "page_pdf": 29,
+  "texte": "Le sur-échantillonnage s’accentue si les individus de l’échantillon initial sont des volontaires. Troisièmement, les membres d’une population cachée, avec de fortes craintes par rapport à la protection de la vie privée, ont tendance à ne pas référer leurs amis les plus proches pour les préserver des risques de poursuite judiciaire ou de stigmatisation. Le référencement se fait donc de manière préférentielle."
+ },
+ {
+  "page": "17",
+  "page_pdf": 29,
+  "texte": "Le référencement se fait donc de manière préférentielle. Quatrièmement, les membres partageant plus (moins) de liens sociaux au sein de la population ont généralement plus (moins) de chances d’être référés. 1.3.2 Échantillonnage par informateurs clés Afin de palier les limites de l’échantillonnage en boule de neige, Deaux and Callaghan (1985) ont introduit l’échantillonnage par informateurs clés qui consiste à questionner des individus bien informés, appelés informateurs clés, sur le comportement des autres individus de la population."
+ },
+ {
+  "page": "17",
+  "page_pdf": 29,
+  "texte": "Entre autres, on peut questionner des travailleurs sociaux, des conseillers en toxicomanie et des responsables de la santé publique sur des tendances en matière de consommation de drogues et de comportement sexuel. Cette approche permet de diminuer l’exagération des comportements peu recommandables. Elle permet également de minimiser la stigmatisation. Bien que l’échantillonnage par informateurs clés tend à résoudre les problèmes liés à la vie privée, il se confronte à d’autres limites :"
+ },
+ {
+  "page": "17",
+  "page_pdf": 29,
+  "texte": "Bien que l’échantillonnage par informateurs clés tend à résoudre les problèmes liés à la vie privée, il se confronte à d’autres limites : — l’orientation professionnel de l’informateur clé peut influencer sa réponse : des responsables de la santé publique peuvent minimiser l’état de santé de leurs patients ;"
+ },
+ {
+  "page": "17",
+  "page_pdf": 29,
+  "texte": "— l’orientation professionnel de l’informateur clé peut influencer sa réponse : des responsables de la santé publique peuvent minimiser l’état de santé de leurs patients ; — dans certains domaines l’informateur clé ne détient pas assez d’informations, par exemple la fréquence d’utilisation de préservatifs est une information strictement — les informateurs clés qui sont des professionnels introduisent un biais institutionnel. En effet, ces informateurs interagissent avec un groupe d’individus bien défini."
+ },
+ {
+  "page": "18",
+  "page_pdf": 30,
+  "texte": "Par exemple, les toxicomanes en contact avec un conseiller ne sont pas choisis aléatoirement. En somme, l’échantillonnage en boule de neige et par informateurs clés permettent d’accéder à des populations cachées par des recrutements successifs. Néanmoins, les échantillons obtenus par ces méthodes ne sont pas aléatoires et ne sont généralement pas représentatifs de la population cible."
+ },
+ {
+  "page": "18",
+  "page_pdf": 30,
+  "texte": "Néanmoins, les échantillons obtenus par ces méthodes ne sont pas aléatoires et ne sont généralement pas représentatifs de la population cible. 1.3.3 Échantillonage fondé sur les répondants L’échantillonnage fondé sur les répondants (EFR) est une méthode d’échantillonnage en chaîne permettant d’accéder à des populations cachées grâce à des incitations. L’EFR a été appliqué pour la première fois par Heckathorn (1997) dans une campagne (étude) de sensibilisation sur le VIH visant des utilisateurs de drogues injectables."
+ },
+ {
+  "page": "18",
+  "page_pdf": 30,
+  "texte": "L’EFR a été appliqué pour la première fois par Heckathorn (1997) dans une campagne (étude) de sensibilisation sur le VIH visant des utilisateurs de drogues injectables. L’EFR a permis de recruter des individus pour participer à la campagne et d’échantillonner la population des utilisateurs de drogues injectables."
+ },
+ {
+  "page": "18",
+  "page_pdf": 30,
+  "texte": "L’EFR a permis de recruter des individus pour participer à la campagne et d’échantillonner la population des utilisateurs de drogues injectables. Les incitations permettent de surmonter les limites retrouvées dans les autres méthodes d’échantillonnage en chaîne, entre autres les problèmes liés au choix de l’échantillon initial, le volontariat, le masquage et la densité des liens sociaux."
+ },
+ {
+  "page": "18",
+  "page_pdf": 30,
+  "texte": "Les incitations permettent de surmonter les limites retrouvées dans les autres méthodes d’échantillonnage en chaîne, entre autres les problèmes liés au choix de l’échantillon initial, le volontariat, le masquage et la densité des liens sociaux. Dans cette section nous allons décrire le processus d’échantillonnage, montrer comment les incitations interviennent dans le processus et donner les différences entre l’EFR et l’échantillonnage en boule de neige. Le processus de recrutement est basé principalement sur une double incitation."
+ },
+ {
+  "page": "18",
+  "page_pdf": 30,
+  "texte": "Le processus de recrutement est basé principalement sur une double incitation. Les individus reçoivent une incitation pour participer à l’étude et une incitation pour recruter d’autres individus à participer à l’étude. Les incitations sont toujours offertes par le chercheur. Les étapes du processus sont ainsi décrites : 1. Des individus sont recrutés pour participer à l’étude, en contre partie d’une première incitation monétaire ou non monétaire. Les premières recrues, nommées graines, sont recrutées par le chercheur. 2."
+ },
+ {
+  "page": "18",
+  "page_pdf": 30,
+  "texte": "2. Les graines reçoivent une deuxième incitation pour chaque individu qu’ils recrutent. Les recrues des graines constituent la vague 1 de recrutement et reçoivent"
+ },
+ {
+  "page": "19",
+  "page_pdf": 31,
+  "texte": "également une première incitation. 3. Chaque individu ayant reçu une première incitation à l’étape 2 (vague 1) reçoit une deuxième incitation pour chaque individu qu’il recrute. Les nouvelles recrues constituent la vague 2 de recrutement et reçoivent aussi une première incitation. 4. Les vagues de recrutement se succèdent avec le même système d’incitation, jusqu’à ce que le chercheur obtienne la taille d’échantillon désirée."
+ },
+ {
+  "page": "19",
+  "page_pdf": 31,
+  "texte": "Les vagues de recrutement se succèdent avec le même système d’incitation, jusqu’à ce que le chercheur obtienne la taille d’échantillon désirée. Généralement, les incitations sont sous la forme de coupon numéroté afin de retracer les liens entre recruteurs et recrues. La figure 1.5 illustre un exemple de coupon avec une identification à remplir et des informations sur l’étude telles que la nature de l’incitation, l’adresse et les horaires d’inscription (Johnston and Sabin, 2010)."
+ },
+ {
+  "page": "19",
+  "page_pdf": 31,
+  "texte": "La figure 1.5 illustre un exemple de coupon avec une identification à remplir et des informations sur l’étude telles que la nature de l’incitation, l’adresse et les horaires d’inscription (Johnston and Sabin, 2010). Le coupon se divise en deux parties : la première partie, remise aux recrues par le recruteur, permet de s’inscrire à l’étude et la seconde partie est utilisée comme reçu par le recruteur. Le nombre de coupons distribués à un individu est limité afin que l’échantillon final soit hétérogène."
+ },
+ {
+  "page": "19",
+  "page_pdf": 31,
+  "texte": "Le nombre de coupons distribués à un individu est limité afin que l’échantillon final soit hétérogène. De plus, un individu ne peut participer qu’une seule fois à l’étude. Par ailleurs, des critères ont été définis afin de reconnaître si un individu appartient à la population cible, permettant d’éviter toute usurpation. La figure 1.6 illustre un exemple d’un processus d’EFR avec une graine G et deux coupons par individu d’un réseau social composé de 15 individus."
+ },
+ {
+  "page": "19",
+  "page_pdf": 31,
+  "texte": "La figure 1.6 illustre un exemple d’un processus d’EFR avec une graine G et deux coupons par individu d’un réseau social composé de 15 individus. La chaîne de recrutement de l’EFR naviguant dans le réseau social est illustrée à la figure 1.6a. Elle commence par la graine G qui recrute les individus A et D (vague 1). Les vagues de recrutement résultantes du processus sont présentées à la figure 1.6b avec 4 vagues."
+ },
+ {
+  "page": "19",
+  "page_pdf": 31,
+  "texte": "Les vagues de recrutement résultantes du processus sont présentées à la figure 1.6b avec 4 vagues. La vague 2 de recrutement est constituée des individus K, I, C, et B et la vague 3 de recrutement est constituée des individus F et N. Par exemple, les individus I et C ont recruté respectivement les individus F et N. Finalement, le réseau social résultant du processus d’EFR est présenté à la figure 1.7b. À partir d’un certain nombre de vagues de recrutement, l’échantillon n’est plus tributaire des graines."
+ },
+ {
+  "page": "19",
+  "page_pdf": 31,
+  "texte": "À partir d’un certain nombre de vagues de recrutement, l’échantillon n’est plus tributaire des graines. De plus, ce nombre de vagues de recrutement est atteint assez rapidement. L’efficacité de l’EFR est principalement basé sur deux incitations : une primaire pour participer à l’étude et une secondaire pour recruter ses pairs pour participer à l’étude. Dans certaines conditions, l’incitation secondaire peut être plus efficace que l’incitation"
+ },
+ {
+  "page": "20",
+  "page_pdf": 32,
+  "texte": "Figure 1.5 – Exemple de coupon pour une enquête à Manus au Brésil (Johnston and Sabin, 2010) primaire (Heckathorn, 1997). En présence seulement d’une incitation primaire, le choix de participer à l’étude est strictement personnel, alors qu’en présence d’une incitation secondaire un recruteur peut convaincre d’autres membres à participer à l’étude. L’efficacité de cette stratégie repose sur le fait qu’un individu détecte plus facilement ses semblables et a plus d’influence sur eux."
+ },
+ {
+  "page": "20",
+  "page_pdf": 32,
+  "texte": "L’efficacité de cette stratégie repose sur le fait qu’un individu détecte plus facilement ses semblables et a plus d’influence sur eux. Les méthodes d’EFR et d’EBN ont un type de recrutement similaire mais elles diffèrent sur trois points. Premièrement, les individus recrutent leurs pairs dans l’EFR tandis qu’ils réfèrent leurs pairs dans l’EBN. Deuxièmement, le nombre de recrutement par individus est limité dans l’EFR tandis que le nombre de référencement par individus est illimité dans l’EBN."
+ },
+ {
+  "page": "20",
+  "page_pdf": 32,
+  "texte": "Deuxièmement, le nombre de recrutement par individus est limité dans l’EFR tandis que le nombre de référencement par individus est illimité dans l’EBN. Troisièmement, les individus reçoivent une incitation pour leur participation et une incitation pour chaque individu recruté dans l’EFR tandis que les individus reçoivent généralement une incitation pour leur participation dans l’EBN. Un réseau social peut être également échantillonné par la méthode d’échantillonnage"
+ },
+ {
+  "page": "21",
+  "page_pdf": 33,
+  "texte": "0.1 Chaine de recrutement naviguant dans le RS 0.2 Arbre de recrutement Graine Vague 1 Vague 2 Vague 3 Vague 4 (a) Chaîne de recrutement naviguant dans le réseau social 0.1 Chaine de recrutement naviguant dans le RS 0.2 Arbre de recrutement Graine Vague 1 Vague 2 Vague 3 Vague 4 (b) Arbre de recrutement Figure 1.6 – Illustration d’un processus d’EFR aléatoire des sommets (EAS). On considère un réseau social représenté par un graphe G = (N , E) avec sa matrice d’adjacence Y de taille N × N et sa matrice de groupes Z de taille N × K."
+ },
+ {
+  "page": "21",
+  "page_pdf": 33,
+  "texte": "On considère un réseau social représenté par un graphe G = (N , E) avec sa matrice d’adjacence Y de taille N × N et sa matrice de groupes Z de taille N × K. Le processus d’EAS du graphe G est décrit comme suit : (i) on tire aléatoirement n individus de l’ensemble N , (ii) on inclut tous les liens sociaux entre les individus sélectionnés à l’étape (i). La figure 1.7c représente le graphe de l’échantillonnage aléatoire des sommets du réseau social de la figure 1.7a obtenu en tirant les mêmes individus issus du processus d’EFR de la figure 1.6."
+ },
+ {
+  "page": "21",
+  "page_pdf": 33,
+  "texte": "La figure 1.7c représente le graphe de l’échantillonnage aléatoire des sommets du réseau social de la figure 1.7a obtenu en tirant les mêmes individus issus du processus d’EFR de la figure 1.6. Les arêtes en pointillées représentent les liens qui sont observés dans l’échantillonnage aléatoire des sommets mais qui n’apparaissent pas dans l’EFR. Il y a donc une perte d’information dans l’EFR par rapport à l’échantillonnage aléatoire des sommets (Yauck et al., 2021), puisque dans l’EFR on observe seulement les liens entre recruteurs et recrues."
+ },
+ {
+  "page": "22",
+  "page_pdf": 34,
+  "texte": "0.3 R´eseau social de la population cible 0.4 Echantillon fond´e sur les r´epondants ´ (a) Réseau social de la population 0.3 R´eseau social de la population cible 0.4 Echantillon fond´e sur les r´epondants ´ (b) Échantillonnage fondé sur les 0.5 Echantillonnage simple (c) Échantillonnage aléatoire des Figure 1.7 – Perte d’information dans l’EFR"
+ },
+ {
+  "page": "23",
+  "page_pdf": 35,
+  "texte": "Dans ce chapitre nous allons présenter le processus de génération d’une population à structure de blocs (PSB) et deux méthodes d’échantillonnage de cette population. Nous allons ensuite présenter la méthode d’estimation par maximum de vraisemblance des paramètres de la PSB, puis en déduire des expressions explicites pour les estimateurs correspondants."
+ },
+ {
+  "page": "23",
+  "page_pdf": 35,
+  "texte": "Nous allons ensuite présenter la méthode d’estimation par maximum de vraisemblance des paramètres de la PSB, puis en déduire des expressions explicites pour les estimateurs correspondants. Nos méthodes seront illustrées à l’aide d’un exemple, accompagnées d’un ensemble de fonctions permettant de générer une PSB, de tirer un échantillon et d’estimer les paramètres de génération de la population. L’aspect computationnel est systématisé à l’aide d’une librairie dans R, dénommée EFRPSB."
+ },
+ {
+  "page": "23",
+  "page_pdf": 35,
+  "texte": "L’aspect computationnel est systématisé à l’aide d’une librairie dans R, dénommée EFRPSB. 2.1 Génération d’une population à structure de blocs On considère une population à structure de blocs comme décrite à la section 1.2. La population est constituée de N individus, numérotés de 1 à N, répartis dans K groupes, numérotés de 1 à K. La matrice d’appartenance aux groupes, notée Z, est une matrice N × K d’éléments Zpi = 1 si le p-ième individu, p = 1, . . . , N, appartient au i-ième groupe, i = 1, . . . , K et Zpi = 0 sinon."
+ },
+ {
+  "page": "23",
+  "page_pdf": 35,
+  "texte": "La matrice d’appartenance aux groupes, notée Z, est une matrice N × K d’éléments Zpi = 1 si le p-ième individu, p = 1, . . . , N, appartient au i-ième groupe, i = 1, . . . , K et Zpi = 0 sinon. La structure sous-jacente de la PSB peut-être décrite par un graphe non orienté et sans cycle G = (N , E), où N := |N | et M := |E|. L’ensemble des sommets N et des arêtes M du graphe G représentent respectivement l’ensemble des individus et des liens entre les individus de la population."
+ },
+ {
+  "page": "23",
+  "page_pdf": 35,
+  "texte": "L’ensemble des sommets N et des arêtes M du graphe G représentent respectivement l’ensemble des individus et des liens entre les individus de la population. Le graphe G est représenté par une matrice d’adjacence N ×N, notée Y , d’éléments Ypq = 1 si l’arête"
+ },
+ {
+  "page": "24",
+  "page_pdf": 36,
+  "texte": "(p, q) existe et Ypq = 0 sinon. La matrice d’adjacence Y est symétrique : pour toute paire de sommets (p, q) on a Ypq=Yqp et Ypp = 0. De plus, la probabilité qu’il existe une arête (p, q) dépend des groupes auxquels appartiennent les sommets p et q. Si les sommets p et q appartiennent respectivement aux groupes i et j, alors elle est donnée par l’élément (i, j) de la matrice de blocs C de taille K × K : où Zp représente le vecteur de groupe du sommet p et correspond à la p-ième ligne de la matrice Z."
+ },
+ {
+  "page": "24",
+  "page_pdf": 36,
+  "texte": "Si les sommets p et q appartiennent respectivement aux groupes i et j, alors elle est donnée par l’élément (i, j) de la matrice de blocs C de taille K × K : où Zp représente le vecteur de groupe du sommet p et correspond à la p-ième ligne de la matrice Z. Conditionnellement à Zp et Zq, la variable aléatoire Ypq suit une loi de Bernoulli de probabilité Z p CZq. Par ailleurs, on suppose que la probabilité qu’un sommet appartienne au groupe i est donnée par θi , où θi est le i-ième élément d’un , tel que PK i=1 θi = 1."
+ },
+ {
+  "page": "24",
+  "page_pdf": 36,
+  "texte": "Par ailleurs, on suppose que la probabilité qu’un sommet appartienne au groupe i est donnée par θi , où θi est le i-ième élément d’un , tel que PK i=1 θi = 1. On suppose que la variable aléatoire Zp suit une loi multinomiale de probabilité θ. La structure communautaire d’une PSB peut être caractérisée par l’homophilie, définie comme la tendance des individus à établir davantage de liens avec des pairs exhibant des caractéristiques semblables aux leurs."
+ },
+ {
+  "page": "24",
+  "page_pdf": 36,
+  "texte": "La structure communautaire d’une PSB peut être caractérisée par l’homophilie, définie comme la tendance des individus à établir davantage de liens avec des pairs exhibant des caractéristiques semblables aux leurs. Elle permet de comparer la densité des liens intra-groupes relativement aux liens inter-groupes. L’homophilie peut être mesurée par le coefficient d’assortativité de Newman (2002) defini par : k=1 Ckj . Étant donné que la matrice C est symétrique, on a Cj. = C.j . L’équation (2.1) peut donc se réécrire comme suit :"
+ },
+ {
+  "page": "24",
+  "page_pdf": 36,
+  "texte": "L’équation (2.1) peut donc se réécrire comme suit : Le coefficient d’assortativité de Newman h est interprété comme suit : — si h > 0 alors la structure communautaire du réseau social est assortative : la densité des liens intra-groupes est plus importante que la densité des liens inter-groupes ;"
+ },
+ {
+  "page": "25",
+  "page_pdf": 37,
+  "texte": "— si h < 0 alors la structure communautaire du réseau social est dissortative : la densité des liens intra-groupes est moins importante que la densité des liens inter-groupes ; — si h = 0 alors la densité des liens intra-groupes est identique à la densité des liens inter-groupes. Pour une population composée de deux groupes, l’homophilie peut être mesurée par le rapport des probabilités qu’il existe un lien entre deux individus du groupe 1, C11, et un lien entre un individu du groupe 1 et un du groupe 2, C12, où C12 ̸= 0 (Gile, 2011) :"
+ },
+ {
+  "page": "25",
+  "page_pdf": 37,
+  "texte": "Pour une population composée de deux groupes, l’homophilie peut être mesurée par le rapport des probabilités qu’il existe un lien entre deux individus du groupe 1, C11, et un lien entre un individu du groupe 1 et un du groupe 2, C12, où C12 ̸= 0 (Gile, 2011) : Une valeur de R supérieure (inférieure) à 1 indique que la structure communautaire de la population est assortative (dissortative)."
+ },
+ {
+  "page": "25",
+  "page_pdf": 37,
+  "texte": "Une valeur de R supérieure (inférieure) à 1 indique que la structure communautaire de la population est assortative (dissortative). En pratique, la génération d’une PSB de paramètres N, C et θ, notée PSB(N, θ, C), peut être décrite en deux étapes : (i) Des groupes, numérotés de 1 à K, sont assignés aléatoirement aux N sommets, numérotés de 1 à N, selon une loi multinomiale de probabilité θ. Pour chaque sommet p le vecteur de groupe Zp ∽ M(1; θ), où M(; ) représente la distribution multinomiale."
+ },
+ {
+  "page": "25",
+  "page_pdf": 37,
+  "texte": "Pour chaque sommet p le vecteur de groupe Zp ∽ M(1; θ), où M(; ) représente la distribution multinomiale. Les vecteurs de groupe Zp sont regroupés dans la matrice de groupes (ii) Des arêtes (p, q) sont générées aléatoirement selon une loi de Bernoulli conditionnellement aux groupes des sommets p et q. Conditionnellement à Zp et Zq, la variable aléatoire Ypq ∽ B(Z p CZq), où B() représente la distribution de Bernoulli."
+ },
+ {
+  "page": "25",
+  "page_pdf": 37,
+  "texte": "Conditionnellement à Zp et Zq, la variable aléatoire Ypq ∽ B(Z p CZq), où B() représente la distribution de Bernoulli. De plus, pour toute paire de sommets (p, q) on a Ypq = Yqp et pour tout sommet 2.2 Échantillonnage d’une population à structure de blocs On considère une PSB(N, θ, C) générée par le processus présenté à la section 2.1. Dans cette section, nous allons présenter deux méthodes d’échantillonnage de la population :"
+ },
+ {
+  "page": "26",
+  "page_pdf": 38,
+  "texte": "l’échantillonnage fondé sur les répondants (EFR) et l’échantillonnage aléatoire des sommets (EAS) comme décrits à la section 1.3.3. L’EFR est une méthode d’échantillonnage par traçage de liens où on sélectionne aléatoirement les voisins des sommets. Deux sommets p et q sont des voisins s’il existe une arête (p, q) entre les deux sommets, i.e. si Ypq = 1. On définie par Cp le nombre maximal de voisins sélectionnés par sommet."
+ },
+ {
+  "page": "26",
+  "page_pdf": 38,
+  "texte": "On définie par Cp le nombre maximal de voisins sélectionnés par sommet. Le processus d’EFR d’un graphe peut être décrit comme suit : (i) s sommets sont tirés aléatoirement et sans remise de la population. Les s premiers sommets tirés représentent les graines. (ii) Pour chaque graine, on tire aléatoirement et sans remise un maximun de Cp sommets parmi ses voisins qui n’ont pas été tirés à l’étape (i)."
+ },
+ {
+  "page": "26",
+  "page_pdf": 38,
+  "texte": "Les s premiers sommets tirés représentent les graines. (ii) Pour chaque graine, on tire aléatoirement et sans remise un maximun de Cp sommets parmi ses voisins qui n’ont pas été tirés à l’étape (i). Les sommets tirés à cette étape constituent la vague 1 de recrutement. (iii) Pour chaque sommet de la vague 1, on tire aléatoirement et sans remise un maximun de Cp sommets parmi ses voisins qui n’ont pas été tirés aux étapes (i) et (ii)."
+ },
+ {
+  "page": "26",
+  "page_pdf": 38,
+  "texte": "Les sommets tirés à cette étape constituent la vague 1 de recrutement. (iii) Pour chaque sommet de la vague 1, on tire aléatoirement et sans remise un maximun de Cp sommets parmi ses voisins qui n’ont pas été tirés aux étapes (i) et (ii). Les sommets tirés à cette étape constituent la vague 2 de recrutement. (iv) Le processus d’échantillonnage se poursuit jusqu’à ce que la taille de l’échantillon n soit atteinte. Le graphe résultant du processus d’échantillonnage est un graphe orienté."
+ },
+ {
+  "page": "26",
+  "page_pdf": 38,
+  "texte": "Le graphe résultant du processus d’échantillonnage est un graphe orienté. En pratique, on suppose que la matrice d’adjacence Y de l’échantillon est symétrique. En effet, si un sommet p recrute un sommet q alors ils partagent un lien dans la population. La PSB(N, θ, C) peut être également échantillonnée par la méthode d’échantillonnage aléatoire des sommets. Le processus d’EAS de la population est décrit comme suit : (i) on tire aléatoirement n sommets du graphe G, (ii) on inclut toutes les arêtes entre les sommets tirés à l’étape (i)."
+ },
+ {
+  "page": "26",
+  "page_pdf": 38,
+  "texte": "Le processus d’EAS de la population est décrit comme suit : (i) on tire aléatoirement n sommets du graphe G, (ii) on inclut toutes les arêtes entre les sommets tirés à l’étape (i). On définit f = n/N la proportion de la population échantillonnée."
+ },
+ {
+  "page": "27",
+  "page_pdf": 39,
+  "texte": "On considère une population à structure de blocs constituée de N = 20 individus répartis dans K = 2 groupes dont les paramètres de génération sont : coefficient d’assortativité de Newman de la population est égal à Le niveau de l’homophilie du réseau social peut être également mesuré par D’après les valeurs de R et h, on peut en déduire que la structure communautaire de la population est assortative. La fonction rsbm de la librairie EFRPSB permet de générer une population à structure de blocs. Elle est utilisée comme suit :"
+ },
+ {
+  "page": "27",
+  "page_pdf": 39,
+  "texte": "Elle est utilisée comme suit : On cherche à estimer la matrice de blocs C à partir d’échantillons tirés par la méthode d’échantillonnage fondé sur les répondants et d’échantillonnage aléatoire des sommets de la population à structure de blocs. On tire un échantillon de taille n = 10 d’une PSB(N, θ, C) par la méthode d’EFR où le nombre de graines s est égal à 1 et le nombre maximal de voisins sélectionnés par sommet Cp est égal à 2."
+ },
+ {
+  "page": "27",
+  "page_pdf": 39,
+  "texte": "On tire un échantillon de taille n = 10 d’une PSB(N, θ, C) par la méthode d’EFR où le nombre de graines s est égal à 1 et le nombre maximal de voisins sélectionnés par sommet Cp est égal à 2. Le graphe résultant du processus d’échantillonnage est illustré à la figure 2.1 où les sommets en gris et en blanc appartiennent respectivement aux groupes 1 et 2. On obtient que le nombre d’arêtes formées par des sommets du groupe 1 est E11 = 4, du groupe 2 est E22 = 2 et des groupes 1 et 2 est E12 = 3."
+ },
+ {
+  "page": "27",
+  "page_pdf": 39,
+  "texte": "On obtient que le nombre d’arêtes formées par des sommets du groupe 1 est E11 = 4, du groupe 2 est E22 = 2 et des groupes 1 et 2 est E12 = 3. Les éléments E11, E22 et E12 sont regroupés dans la matrice du nombre d’arêtes entre les groupes qui"
+ },
+ {
+  "page": "28",
+  "page_pdf": 40,
+  "texte": "Figure 2.1 – Graphe résultant du processus d’EFR d’une PSB(N, θ, C) est donnée par De plus, les groupes 1 et 2 sont constitués respectivement de B1 = 6 et B2 = 4 sommets. On en déduit que le nombre maximal d’arêtes qu’on peut former avec des sommets du groupe 1 et 2 est A12 = B1B2 = 24."
+ },
+ {
+  "page": "28",
+  "page_pdf": 40,
+  "texte": "On en déduit que le nombre maximal d’arêtes qu’on peut former avec des sommets du groupe 1 et 2 est A12 = B1B2 = 24. Les éléments A11, A22 et A12 sont regroupés dans la matrice du nombre d’arêtes possibles entre les groupes qui est donnée par D’aprés l’équation (1.6) de la section 1.2.3, les estimateurs du maximum de vraisemblance des éléments de la matrice de blocs C sont Cb11 = E11/A11 = 0.266,"
+ },
+ {
+  "page": "29",
+  "page_pdf": 41,
+  "texte": "regroupés dans la matrice Remarque 1. Si la taille du groupe i, Bi est égale à 0 ou 1, alors le nombre maximal d’arêtes qu’on peut former avec des sommets du groupe i est égal 0, donc l’estimateur du maximum de vraisemblance Cbii n’existe pas."
+ },
+ {
+  "page": "29",
+  "page_pdf": 41,
+  "texte": "Si la taille du groupe i, Bi est égale à 0 ou 1, alors le nombre maximal d’arêtes qu’on peut former avec des sommets du groupe i est égal 0, donc l’estimateur du maximum de vraisemblance Cbii n’existe pas. De plus, si Bi est égale à 0, alors l’estimateur du maximum de vraisemblance Cbij n’existe pas. du coefficient d’assortativité de Newman de l’échantillon est égal à Le niveau de l’homophilie de l’échantillon est également donné par Les fonctions sample.EFR et estimate.MBlocs permettent de tirer un échantillon par la méthode d’EFR et d’estimer la matrice de blocs."
+ },
+ {
+  "page": "29",
+  "page_pdf": 41,
+  "texte": "Elles sont utilisées comme suit : 4 Echantillon _ EFR <- sample . EFR (G ,n ,s , Cp ) 5 MBlocs _ EFR <- estimate . MBlocs ( Echantillon _ EFR ) On tire un échantillon de taille n = 8 d’une PSB(N, C, θ) par la méthode d’EAS. Le graphe résultant du processus d’échantillonnage est illustré à la figure 2.2 où les sommets en gris et en blanc appartiennent respectivement aux groupes 1 et 2. La fonction sample.EAS permet de tirer un échantillon d’une PSB par la méthode d’EAS. Elle est utilisée comme suit :"
+ },
+ {
+  "page": "30",
+  "page_pdf": 42,
+  "texte": "Figure 2.2 – Graphe résultant du processus d’EAS d’une PSB(N, θ, C) 3 Echantillon _ EAS <- sample . EAS (G ,n ) De façon similaire aux calculs faits avec l’EFR, nous obtenons pour l’EAS les matrices suivantes. La matrice du nombre d’arêtes entre les groupes de l’échantillon est donnée et la matrice du nombre d’arêtes possibles entre les groupes est donnée par On en deduit que l’estimation de la matrice de blocs par maximum de vraisemblance est donnée par On a Cb1. = 0.933 et Cb2. = 0.999."
+ },
+ {
+  "page": "30",
+  "page_pdf": 42,
+  "texte": "On en déduit que l’estimation du coefficient d’assortativité de Newman de l’échantillon est égal à Le niveau de l’homophilie de l’échantillon est également donné par Rb = 0.6/0.33 = 1.8."
+ },
+ {
+  "page": "31",
+  "page_pdf": 43,
+  "texte": "CHAPITRE III ÉTUDE DE SIMULATIONS Le but de cette étude de simulations est d’évaluer, puis de comparer le biais et la précision des estimations du niveau d’homophilie calculées à partir d’échantillons tirés de populations à structure de blocs par (i) la méthode d’échantillonnage fondé sur les répondants et (ii) la méthode d’échantillonnage aléatoire des sommets. Des PSB constituées de N = 2000 sommets répartis dans K = 2 groupes sont générées pour différentes valeurs du vecteur θ et de la matrice de blocs C."
+ },
+ {
+  "page": "31",
+  "page_pdf": 43,
+  "texte": "Des PSB constituées de N = 2000 sommets répartis dans K = 2 groupes sont générées pour différentes valeurs du vecteur θ et de la matrice de blocs C. On tire ensuite des échantillons EFR et EAS suivant les paramètres de simulation présentés dans le tableau 3.1. Pour chaque combinaison des paramètres de la population et de la méthode d’échantillonnage, B = 1000 répétitions sont effectuées et des estimations du coefficient d’assortativité de Newman h, correspondant au niveau d’homophilie, sont calculées."
+ },
+ {
+  "page": "31",
+  "page_pdf": 43,
+  "texte": "Pour chaque combinaison des paramètres de la population et de la méthode d’échantillonnage, B = 1000 répétitions sont effectuées et des estimations du coefficient d’assortativité de Newman h, correspondant au niveau d’homophilie, sont calculées. Le biais relatif de l’estimation du niveau d’homophilie est donné par Les figures 3.1 et 3.2 illustrent la distribution du biais relatif du niveau d’homophilie pour les méthodes d’échantillonnage EFR et EAS, respectivement. Les résultats des figures sont commentés dans les sections 3.1 et 3.2"
+ },
+ {
+  "page": "32",
+  "page_pdf": 44,
+  "texte": "Tableau 3.1 – Valeurs des paramètres de simulation Paramètres Valeurs Populations à structure de blocs Échantillonnage fondé sur les répondants Échantillonnage aléatoire des sommets 3.1 Distribution du biais relatif du niveau d’homophilie pour l’EFR La figure 3.1 montre que les estimations calculées à partir des échantillons obtenus par la méthode d’EFR sont biaisées pour toutes les combinaisons des paramètres de la population et de la méthode d’échantillonnage."
+ },
+ {
+  "page": "32",
+  "page_pdf": 44,
+  "texte": "Par ailleurs, la variabilité des estimations est beaucoup plus prononcée lorsque la population est fortement débalancée, i.e. dans le cas où θ = (0.1, 0.9) et lorsque la structure communautaire est assortative, i.e. pour (C11, C12, C22) = (0.4, 0.1, 0.4) correspondant à un niveau d’homophilie h = 0.6. Elle diminue cependant à mesure que la proportion de la population échantillonnée f augmente."
+ },
+ {
+  "page": "32",
+  "page_pdf": 44,
+  "texte": "Elle diminue cependant à mesure que la proportion de la population échantillonnée f augmente. Le tableau B.1 de l’annexe B montre également que les estimations des éléments Cij de la matrice de blocs C sont biaisées, expliquant les biais observés des estimations du coefficient d’assortativité h. Ce résultat s’explique par le fait que le réseau social de l’échantillon EFR offre une pho-"
+ },
+ {
+  "page": "33",
+  "page_pdf": 45,
+  "texte": "Figure 3.1 – Distribution du biais relatif de l’estimation du niveau d’homophilie pour l’échantillonnage fondé sur les répondants. tographie partielle du réseau social de la population : seuls les liens entre les recruteurs et les recrues sont observés. L’absence de certains liens entre les individus de l’échantillon rend souvent difficile l’obtention d’estimations non biaisées des paramètres associés à la matrice de blocs C."
+ },
+ {
+  "page": "33",
+  "page_pdf": 45,
+  "texte": "L’absence de certains liens entre les individus de l’échantillon rend souvent difficile l’obtention d’estimations non biaisées des paramètres associés à la matrice de blocs C. Ainsi, pour l’échantillonnage EFR, le réseau social obtenu n’est pas représentatif du réseau social de la population et donc ne permet pas une estimation non biaisée des éléments Cij de la matrice de blocs et du paramètre d’homophilie h."
+ },
+ {
+  "page": "33",
+  "page_pdf": 45,
+  "texte": "Ainsi, pour l’échantillonnage EFR, le réseau social obtenu n’est pas représentatif du réseau social de la population et donc ne permet pas une estimation non biaisée des éléments Cij de la matrice de blocs et du paramètre d’homophilie h. Ce résultat a été mis en exergue dans les travaux de Yauck et al.(2021) où des échantillons EFR ont été tirés de populations générées à l’aide de modèles exponentiels de graphe"
+ },
+ {
+  "page": "34",
+  "page_pdf": 46,
+  "texte": "3.2 Distribution du biais relatif du niveau d’homophilie pour l’EAS La figure 3.2 montre que les estimations calculées à partir des échantillons obtenus par la méthode d’EAS ne sont pas biaisées pour toutes les combinaisons des paramètres de la population et de la méthode d’échantillonnage. Par ailleurs, la variabilité des estimations est beaucoup plus prononcée lorsque la population est fortement débalancée, i.e. dans le cas où θ = (0.1, 0.9)."
+ },
+ {
+  "page": "34",
+  "page_pdf": 46,
+  "texte": "Par ailleurs, la variabilité des estimations est beaucoup plus prononcée lorsque la population est fortement débalancée, i.e. dans le cas où θ = (0.1, 0.9). L’augmentation de la variabilité s’accentue à mesure que la proportion de la population échantillonnée f diminue."
+ },
+ {
+  "page": "34",
+  "page_pdf": 46,
+  "texte": "L’augmentation de la variabilité s’accentue à mesure que la proportion de la population échantillonnée f diminue. Le tableau B.2 de l’annexe B montre que les estimations des éléments Cij de la matrice de bloc ne sont pas biaisées pour la plupart des combinaisons des paramètres de la population et de la méthode d’échantillonnage, expliquant les biais négligeables observés pour les estimations du coefficient d’assortativité h."
+ },
+ {
+  "page": "34",
+  "page_pdf": 46,
+  "texte": "Ce résultat s’explique par le fait que le réseau social obtenu de l’échantillon EAS, pour lequel tous les liens entre les individus de l’échantillon sont observés, est représentatif du réseau social de la population et donc permet une estimation non biaisée des éléments Cij et du paramètre d’homphilie h."
+ },
+ {
+  "page": "35",
+  "page_pdf": 47,
+  "texte": "Figure 3.2 – Distribution du biais relatif de l’estimation du niveau d’homophilie pour l’échantillonnage aléatoire simple."
+ },
+ {
+  "page": "37",
+  "page_pdf": 49,
+  "texte": "L’estimation des paramètres d’interactions communautaires telles que l’hompohilie, définie comme la tendance pour les individus partageant des caractéristiques similaires à former plus de liens sociaux, pose des défis méthodologiques importants lorsque le réseau social sous-jacent est partiellement observé."
+ },
+ {
+  "page": "37",
+  "page_pdf": 49,
+  "texte": "Cette question a fait l’objet d’avancées méthodologiques importantes lorsque le réseau social observé est obtenu à partir de l’échantilonnage fondé sur les répondants, une technique d’échantillonnage pour les populations dites cachées qui s’appuie sur les liens sociaux entre les individus pour recruter des participants. Ce rapport a traité la question de l’estimation du niveau d’homophilie lorsque le réseau social sous-jacent de la population est à structure de blocs, dans un contexte d’échantillonnage EFR."
+ },
+ {
+  "page": "37",
+  "page_pdf": 49,
+  "texte": "Ce rapport a traité la question de l’estimation du niveau d’homophilie lorsque le réseau social sous-jacent de la population est à structure de blocs, dans un contexte d’échantillonnage EFR. Les résultats de l’étude de simulations ont montré que les estimations du niveau d’homophilie sont biaisées pour toutes les combinaisons des paramètres de la population et de l’échantillon."
+ },
+ {
+  "page": "37",
+  "page_pdf": 49,
+  "texte": "Les résultats de l’étude de simulations ont montré que les estimations du niveau d’homophilie sont biaisées pour toutes les combinaisons des paramètres de la population et de l’échantillon. Ces résultats confirment, à la lumière des travaux de Yauck et al.(2021), que le réseau social observé pour l’échantillonnage EFR, qui ne reporte que les liens entre les recrues et les recruteurs, n’est pas représentatif du réseau social de la population et donc ne permet pas une estimation non biaisée du paramètre d’homophilie."
+ },
+ {
+  "page": "37",
+  "page_pdf": 49,
+  "texte": "L’étude s’est intéressé aux populations à structure de blocs constituées de deux groupes ; une généralisation des résultats empiriques à plusieurs groupes pourrait mieux étayer les conclusions du rapport. Par ailleurs, cette étude s’est principalement intéressée à l’estimation du niveau d’homophilie. Une extension des résultats à d’autres paramètres d’interactions communautaires tels que la densité du réseau social et l’activité différentielle pourrait être pertinente."
+ },
+ {
+  "page": "39",
+  "page_pdf": 51,
+  "texte": "CODE R DES FONCTIONS DES SIMULATIONS 1 Fonction de génertation d’une populations à structure de blocs 1 rsbm < - function (N ,p ,C){ 2 Z <- rmultinom (N , size =1, prob = p ) 8 return ( list ( Z=Z ,Y =Y )) 2 Fonction d’échantillonnage fondé sur les répondants 1 sample . EFR <- function (G ,n ,s , Cp ){ 2 V_ Groupe < - function ( Z) { 3 return ( cbind (1: dim ( Z )[2] , apply (Z ,2, 4 function ( Zp ) return ( which ( Zp ==1 ))))) 6 sample ."
+ },
+ {
+  "page": "39",
+  "page_pdf": 51,
+  "texte": "EFR <- function (G ,n ,s , Cp ){ 2 V_ Groupe < - function ( Z) { 3 return ( cbind (1: dim ( Z )[2] , apply (Z ,2, 4 function ( Zp ) return ( which ( Zp ==1 ))))) 6 sample . RDS <- function ( attr .df , adj .mat , n =100, 7 nSeeds =1, nCp =2, nCprob =c( rep (0, nCp ),1), 8 replace = FALSE ){ 9 N <- dim ( adj . mat )[1]"
+ },
+ {
+  "page": "40",
+  "page_pdf": 52,
+  "texte": "10 pi <- apply ( adj .mat , 1, sum ) 12 edges <- data . frame ( node 1= rep (NA , n - nSeeds ) , 13 node 2= rep (NA , n - nSeeds )) 14 seeds <- sample (N , nSeeds , prob =pi , replace = replace ) 15 nodes [1: nSeeds ] <- seeds 16 if (! replace ) adj . mat [ , seeds ] <- 0 18 end <- nSeeds + 1 19 while ( curr < end ) { 20 adj <- which ( adj . mat [ nodes [ curr ] ,] == 1) 21 if( replace ) num <- min ( sample . int ( nCp +1, 1, 22 prob = nCprob ) -1, n - end +1) 23 else num <- min ( sample . int ( nCp +1, 1, 24 prob = nCprob ) -1, length ( adj ), n - end +1) 26 samp . adj <- adj [ sample ( length ( adj ), num , 27 replace = replace )] 28 nodes [ end :( end + num -1)] <- samp . adj 29 edges [( end - nSeeds ):( end - nSeeds + num -1) ,] <- 30 cbind ( curr , end :( end + num -1)) 32 adj . mat [ nodes [ curr ] ,] <- 0 33 adj . mat [, samp . adj ] <- 0 36 curr <- curr + 1 37 end <- end + num"
+ },
+ {
+  "page": "41",
+  "page_pdf": 53,
+  "texte": "40 nodes <- nodes [ -( end :n )] 41 edges <- edges [ -( end :n ) ,] 43 return ( list ( nodes = attr .df[ nodes ,1] , edges = edges , 44 degree = pi [ nodes ], 48 A_ ech <- igraph :: graph _ from _ data _ frame ( Ech _ RDS $ edges ) 49 Y_ ech <- as. matrix ( igraph :: as_ adjacency _ matrix (A _ ech )) 50 Y_ ech [ lower . tri (Y _ ech )] < -t( Y_ ech )[ lower . tri ( Y_ ech )] 51 Z_ ech <- G$ Z[ , Ech _ RDS $ nodes ] 52 return ( list ( Y_ ech =Y _ ech , Z_ ech =Z_ ech )) 3 Fonction d’échantillonnage aléatoire des sommets 1 sample ."
+ },
+ {
+  "page": "41",
+  "page_pdf": 53,
+  "texte": "EAS < - function (G ,n ){ 4 M <- sample (1:dim ( Y )[1] ,n , replace = F ) 4 Fonction d’estimation de la matrice de blocs 1 estimate . MBlocs <- function (G ){"
+ },
+ {
+  "page": "42",
+  "page_pdf": 54,
+  "texte": "8 tmp 1 <- tmp 9 diag ( tmp1) <- diag ( tmp 1)-1 5 Mise en application des fonctions 8 Echantillon _ EFR <- sample . EFR (G ,n ,s , Cp ) 9 Echantillon _ EAS <- sample . EAS (G ,n ) 10 MBlocs _ EFR <- estimate . MBlocs ( Echantillon _ EFR ) 11 MBlocs _ EAS <- estimate . MBlocs ( Echantillon _ EAS ) 12 MBlocs _ EAS 13 MBlocs _ EFR"
+ },
+ {
+  "page": "43",
+  "page_pdf": 55,
+  "texte": "TABLEAUX COMPLÉMENTAIRES DES SIMULATIONS Pour chaque combinaison des paramètres du tableau 3.1, B = 1000 répétitions sont effectuées et des estimations des éléments Cij de la matrice de blocs sont calculées. Le biais relatif de l’estimateur, Cbij de l’élément Cij de la matrice de blocs est donné par et la racine carrée de l’erreur quadratique moyenne relative de l’estimateur, Cbij de l’élément Cij de la matrice de blocs est donnée par ij représente l’estimation de Cij obtenue à la b-ième répétition."
+ },
+ {
+  "page": "43",
+  "page_pdf": 55,
+  "texte": "Les résultats du biais relatif et de la racine carrée de l’erreur quadratique moyenne relative des estimations Cij sont illustrés respectivement dans les tableaux B.1 et B.2 pour l’EFR et l’EAS. Le niveau d’homphilie, h = 0.6 correspond à une PSB dont la structure communautaire est assortative, i.e. (C11, C12, C22) = (0.4, 0.1, 0.4) et le niveau d’homphilie, h = −0.6 correspond à une PSB dont la structure communautaire est"
+ },
+ {
+  "page": "44",
+  "page_pdf": 56,
+  "texte": "Tableau B.1 – Pourcentage du biais relatif (BRij ) et de la racine carrée de l’erreur quadratique moyenne relative (ERij ) de l’estimation des éléments Cij de la matrice de blocs obtenue à partir d’EFR."
+ },
+ {
+  "page": "45",
+  "page_pdf": 57,
+  "texte": "Tableau B.2 – Pourcentage du biais relatif (BRij ) et de la racine carrée de l’erreur quadratique moyenne relative (ERij ) de l’estimation des éléments Cij de la matrice de blocs obtenue à partir d’EAS."
+ }
+]

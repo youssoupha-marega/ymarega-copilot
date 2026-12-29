@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version-file: .python-version
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - run: ruff check .
+      - run: pytest -q
+      - run: python -m evaluation.evaluer
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t copilote .
+      - name: La page répond avec 512 Mo de mémoire
+        run: |
+          docker run -d --name demo -m 512m -p 8501:8501 copilote
+          curl --fail --silent --retry 15 --retry-delay 2 --retry-all-errors http://localhost:8501/_stcore/health
+          docker exec demo python -c "from copilote.recherche import charger; print(charger().chercher('homophilie')[0])"
+          docker stats --no-stream demo
+
+  deploy:
+    needs: [test, docker]
+    if: github.event_name == 'push' && vars.HEROKU_APP_NAME != ''
+    runs-on: ubuntu-latest
+    concurrency: heroku
+    env:
+      IMAGE: registry.heroku.com/${{ vars.HEROKU_APP_NAME }}/web
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "$HEROKU_API_KEY" | docker login registry.heroku.com -u _ --password-stdin
+        env:
+          HEROKU_API_KEY: ${{ secrets.HEROKU_API_KEY }}
+      - run: docker build --provenance=false -t "$IMAGE" .
+      - run: docker push "$IMAGE"
+      - run: curl -s https://cli-assets.heroku.com/install.sh | sh
+      - run: heroku container:release web -a "${{ vars.HEROKU_APP_NAME }}"
+        env:
+          HEROKU_API_KEY: ${{ secrets.HEROKU_API_KEY }}
