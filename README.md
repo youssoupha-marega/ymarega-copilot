@@ -2,7 +2,7 @@
 
 **Posez une question à un rapport de maîtrise de 60 pages. Le copilote cherche les passages utiles et vous montre la page.**
 
-**[Essayer la démo](https://ymarega-copilot-54d75654c763.herokuapp.com/)** (la première ouverture peut prendre quelques secondes)
+**[Essayer la démo](https://copilote.youssouphamarega.com/)** (la première ouverture peut prendre quelques secondes)
 
 ![Le copilote trouve un passage et ouvre la page du rapport](docs/demo.png)
 
